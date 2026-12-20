@@ -8,7 +8,7 @@
 
 [![Release](https://img.shields.io/github/v/release/shanghe000/tide-lens-harness?label=Release&color=177d73)](https://github.com/shanghe000/tide-lens-harness/releases/latest)
 [![Tests](https://github.com/shanghe000/tide-lens-harness/actions/workflows/test.yml/badge.svg)](https://github.com/shanghe000/tide-lens-harness/actions/workflows/test.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-177d73.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-177d73.svg)](LICENSE)
 
 <img src="docs/media/tide-lens-home.jpg" alt="Tide Lens workbench with a candlestick chart, trend line, and modeled liquidation heatmap" width="100%">
 
@@ -77,4 +77,4 @@ npm pack
 
 Configure `HTTPS_PROXY`, `HTTP_PROXY`, `NO_PROXY`, and `NODE_USE_ENV_PROXY=1` if your network requires a proxy. The standalone demo needs no Harness login.
 
-[Contributing](CONTRIBUTING.md) · [Issues](https://github.com/shanghe000/tide-lens-harness/issues) · [Security](SECURITY.md) · [MIT license](LICENSE)
+[Contributing](CONTRIBUTING.md) · [Issues](https://github.com/shanghe000/tide-lens-harness/issues) · [Security](SECURITY.md) · [MITNC-1.0 license](LICENSE)

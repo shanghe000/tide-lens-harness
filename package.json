@@ -3,7 +3,7 @@
   "version": "0.3.0",
   "private": true,
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Tide Lens — DeepSeek Harness 的永续合约研究看板",
   "main": "./harness-host.mjs",
   "exports": {
