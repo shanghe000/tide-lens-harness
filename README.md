@@ -8,7 +8,7 @@
 
 [![Release](https://img.shields.io/github/v/release/shanghe000/tide-lens-harness?label=Release&color=177d73)](https://github.com/shanghe000/tide-lens-harness/releases/latest)
 [![Tests](https://github.com/shanghe000/tide-lens-harness/actions/workflows/test.yml/badge.svg)](https://github.com/shanghe000/tide-lens-harness/actions/workflows/test.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-177d73.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-177d73.svg)](LICENSE)
 
 <img src="docs/media/tide-lens-home.jpg" alt="Tide Lens 行情工作台，展示 K 线趋势线和估算清算热力图" width="100%">
 
@@ -77,4 +77,4 @@ npm pack
 
 打不开交易所时，可为 Node.js 设置 `HTTPS_PROXY`、`HTTP_PROXY`、`NO_PROXY` 与 `NODE_USE_ENV_PROXY=1`。独立演示无需 Harness 登录。
 
-[贡献指南](CONTRIBUTING.md) · [问题反馈](https://github.com/shanghe000/tide-lens-harness/issues) · [安全报告](SECURITY.md) · [MIT 许可](LICENSE)
+[贡献指南](CONTRIBUTING.md) · [问题反馈](https://github.com/shanghe000/tide-lens-harness/issues) · [安全报告](SECURITY.md) · [MITNC-1.0 许可](LICENSE)
